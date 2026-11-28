@@ -17,8 +17,8 @@ about: Suggest a new feature or an improvement to existing functionality.
 
 ## Possible Implementation
 
-<!-- If applicable, suggest an implementation approach or mathematical formulation. -->
+<!-- If applicable, suggest an implementation approach or reference implementation. -->
 
 ## Additional Context
 
-<!-- Include any relevant references, publications, or related issues. -->
+<!-- Include any relevant references, publications, benchmarks, or related issues. -->
