@@ -1,0 +1,5 @@
+{
+    "$schema": "https://context7.com/schema/context7.json",
+    "projectTitle": "FastHashes",
+    "description": "FastHashes is a fully managed C# library for .NET that implements several non-cryptographic hash functions. It can return hashes as typed values, byte arrays, or formatted strings."
+}

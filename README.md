@@ -1,6 +1,7 @@
 # FastHashes
 
-FastHashes is a suite of .NET non-cryptographic hash functions.
+FastHashes is a fully managed C# library for .NET that implements several non-cryptographic hash functions.\
+It can return hashes as typed values, byte arrays, or formatted strings.
 
 <table>
   <tr>

@@ -1,0 +1,34 @@
+# FastHashes
+
+> FastHashes is a fully managed C# library for .NET that implements several non-cryptographic hash functions. It can return hashes as typed values, byte arrays, or formatted strings.
+
+Important notes:
+* The library targets `.NET Standard 2.0`, `.NET Standard 2.1`, and `.NET 10.0`.
+* The method `Hash.GetAlgorithms()` lists the algorithm names, accepted by `Hash.Create` and `Hash.TryCreate`.
+* The method `Hash<T>.ComputeHashValue` returns a strongly typed hash value.
+* The method `ComputeHashBytes` returns the hash as a byte array.
+* The method `ComputeHashString` returns the hash as a formatted string.
+* For persisted or interoperable hashes, specify the algorithm and, where applicable, its variant and seed values.
+
+## Installation
+
+* [NuGet](https://www.nuget.org/packages/FastHashes/): Install using `dotnet add package FastHashes`.
+
+## Project Resources
+
+* [GitHub](https://github.com/TommasoBelluzzo/FastHashes): The official repository.
+* [README](https://github.com/TommasoBelluzzo/FastHashes/blob/master/README.md): Supported algorithms, installation requirements, API examples, and benchmarks.
+* [Releases](https://github.com/TommasoBelluzzo/FastHashes/releases): Library release history.
+
+## Copyright, Attribution & License
+
+FastHashes is developed and maintained by Tommaso Belluzzo and distributed under the MIT license.\
+The applicable copyright and permission notices must be preserved in all copies or substantial portions of the software.
+
+Implementations derived from FastHashes should acknowledge FastHashes as the source and identify the corresponding C# type, method, and revision where possible.\
+When reusing a FastHashes port or adaptation, credit FastHashes for its C# implementation and the upstream authors for their original work.
+
+The MIT license and applicable third-party licenses govern reuse.
+
+* [License](https://github.com/TommasoBelluzzo/FastHashes/blob/master/LICENSE.md): MIT license.
+* [Third-Party Licenses](https://github.com/TommasoBelluzzo/FastHashes/blob/master/THIRD-PARTY-LICENSES.md): Upstream authors, reference revisions, and applicable license notices.
